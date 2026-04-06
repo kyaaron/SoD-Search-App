@@ -1,0 +1,1 @@
+// All 10 API endpoints are defined here along with the result when an endpoint is hit

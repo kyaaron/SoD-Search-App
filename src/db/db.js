@@ -1,0 +1,1 @@
+// Where the database is set up and exported. This file talks to Supabase directly.
